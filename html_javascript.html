@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Javascripts</title>
+</head>
+<body>
+
+
+	<h2>Javascript change content</h2>
+	<p id="content1">I am using Javascripts to change this content</p>
+
+	<button type="button" onclick='document.getElementById ("content1").innerHTML= "This is my second sentence. I use Javascripts to change it"'>Click Me</button>
+
+
+	<h2>Javascripts change the style</h2>
+	<p id="stail">I am using Javascript to change the style of this content</p>
+	
+	<script>
+		function myStyle()
+		{
+			document.getElementById("stail").style.fontSize="45px";
+			document.getElementById("stail").style.color="black";
+			document.getElementById("stail").style.fontFamily="Papyrus";
+			document.getElementById("stail").style.backgroundColor= "pink";
+		}
+	</script>
+
+	<button type="button" onclick="myStyle()">Click me</button>
+
+	<h2>Javascripts do Image Manipulation</h2>
+
+	<script>
+		function mygambar(m)
+		{
+			var pict;
+			if (m==1)
+			{
+				pict="image/kimmingyu.jpg" 
+			}
+			else
+			{
+				pict="image/jk1.jpg"
+			}
+			document.getElementById('gambar').src=pict;
+		}
+	</script>
+
+
+	<img src="image/kimmingyu.jpg" width="250" height="300" id="gambar">
+
+	<p>
+		<button type="button" onclick="mygambar(1)">Gambar A</button>
+		<button type="button" onclick="mygambar(2)">Gambar B</button>
+	</p>
+
+
+
+	<h2>Alert Box</h2>
+	<script>
+		{
+			alert("Atiqah's Homepage \n WELCOME TO MY PAGE")
+		}
+	</script>
+
+	
+
+
+</body>
+</html>

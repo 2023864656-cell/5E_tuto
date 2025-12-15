@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Table</title>
+
+	<style>
+		table, tr, th, td 
+		{
+			border: 2px solid black;
+			border-collapse: collapse;
+		}
+
+		th, td
+		{
+			padding: 30px;
+		} 
+
+		th 
+		{
+			background-color: burlywood;
+			color: brown;
+		}
+
+		td:nth-child(odd)
+		{
+			background-color: khaki;
+		}
+		td:nth-child(even)
+		{
+			background-color: beige;
+		}
+
+		td 
+		{
+			text-align: center;
+		}
+
+		td:hover 
+		{
+			background-color: lightgrey;
+		}
+
+
+	</style>
+
+
+</head>
+<body>
+   
+     <h1>Basic Table</h1>
+
+     <table style="width:100%">
+     	<caption>Table 1:Basic HTML Table</caption>
+     	 <tr>
+     	 	<th style="width:20%">Name</th>
+     	 	<th style="width:15%">Student id</th>
+     	 	<th style="width:45%">Picture</th>
+     	 	<th style="width:10%">Phone Number</th>
+     	 </tr>
+
+     	 <tr>
+     	 	<td>Nur Atiqah Najwa Binti Mohd Kamarudin</td>
+     	 	<td>2023864656</td>
+     	 	<td><img src="image/123.jpg" style="height: 100px;"></td>
+     	 	<td>0173542728</td>
+     	 </tr>
+
+     	 <tr>
+     	 	<td>Nur Atiqah Najwa Binti Mohd Kamarudin</td>
+     	 	<td>2023864656</td>
+     	 	<td><img src="animation/cat.gif" style="height: 100px;"></td>
+     	 	<td>0173542728</td>
+     	 </tr>
+
+     	 <tr style="height: 250px">
+     	 	<td>Nur Atiqah Najwa Binti Mohd Kamarudin</td>
+     	 	<td>2023864656</td>
+     	 	<td><img src="image/sky.jpg" style="height: 100px;"></td>
+     	 	<td>0173542728</td>
+     	 </tr>
+     </table>
+
+
+     <h1>COLSPAN</h1>
+
+    <table style="width: 100%">
+    	
+    	<tr>
+    		<th>Name</th>
+    		<th>Student id</th>
+    		<th colspan="3">Subject</th>
+    	</tr>
+
+    	<tr>
+    		<td>Nur Atiqah Najwa</td>
+    		<td>2023864656</td>
+    		<td>IMS456</td>
+    		<td>IMS457</td>
+    		<td>IMD311</td>
+    	</tr>
+
+
+    </table>
+
+     <h1>ROWSPAN</h1>
+
+     <table style="width:70%">
+     	
+     	<tr>
+     		<th>Name</th>
+     		<td>Atiqah</td>
+     	</tr>
+
+     	<tr>
+     		<th rowspan="2">Email</th>
+     		<td>atiqah@gmail.com</td>
+     	</tr>
+
+     	<tr>
+     		<td>najwa@gmail.com</td>
+     	</tr>
+
+
+     	<tr>
+     		<th>Alamat</th>
+     		<td rowspan="2">Kelantan</td>
+     	</tr>
+
+     	<tr>
+     		<th>Alamat Surat</th>
+     	</tr>
+
+
+
+
+
+     </table>
+
+
+
+</body>
+</html>
